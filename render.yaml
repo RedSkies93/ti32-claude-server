@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: ti32-claude-server
+    runtime: node
+    plan: free
+    rootDir: server
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false
